@@ -1,0 +1,12 @@
+.worktrees/
+dist/
+.codex_work/
+*.log
+codex.exe_*.log
+*.user
+*.suo
+bin/
+obj/
+pos.ini
+day.ini
+opacity.ini
